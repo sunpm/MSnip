@@ -32,6 +32,7 @@ Zero third-party dependencies · 0% idle CPU · Local-first privacy · Free for 
 ## Quick Install
 
 ```bash
+brew trust --cask xy-tuoren/msnip/msnip
 brew tap xy-tuoren/msnip https://github.com/xy-tuoren/MSnip
 brew install --cask xy-tuoren/msnip/msnip
 ```

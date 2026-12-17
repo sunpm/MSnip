@@ -33,6 +33,7 @@
 ## 快速安装
 
 ```bash
+brew trust --cask xy-tuoren/msnip/msnip
 brew tap xy-tuoren/msnip https://github.com/xy-tuoren/MSnip
 brew install --cask xy-tuoren/msnip/msnip
 ```
